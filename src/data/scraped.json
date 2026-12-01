@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-30T06:48:25.311Z",
+  "collectedAt": "2026-12-01T01:21:39.381Z",
   "sources": [
     {
       "name": "러닝온",
@@ -62,7 +62,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-09-10",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -88,7 +88,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-06",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -109,13 +109,13 @@
         "closePrecision": "day"
       },
       "fees": "45,000원부터",
-      "note": "오늘 마감",
+      "note": "접수 마감",
       "url": "https://roadracing.co.kr/",
       "listingUrl": "https://runningon.co.kr/races/hwang-youngjo-road-race-2026",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-08-14",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -140,7 +140,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-08-09",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -165,7 +165,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-09-09",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -190,7 +190,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-10-08",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -210,13 +210,13 @@
         "closePrecision": "day"
       },
       "fees": "40,000원부터",
-      "note": "오늘 마감",
+      "note": "접수 마감",
       "url": "https://charun.co.kr/",
       "listingUrl": "https://runningon.co.kr/races/seongnam-heritage-run-2026",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-10-22",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -242,7 +242,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-27",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -263,13 +263,13 @@
         "closePrecision": "day"
       },
       "fees": "30,000원부터",
-      "note": "오늘 10:00 오픈",
+      "note": "오늘 마감",
       "url": "https://daegumarathon.daegu.go.kr/",
       "listingUrl": "https://runningon.co.kr/races/daegu-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-23",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -290,13 +290,13 @@
         "closePrecision": "day"
       },
       "fees": "50,000원부터",
-      "note": "오늘 마감",
+      "note": "접수 마감",
       "url": "https://ggimarathon.com",
       "listingUrl": "https://runningon.co.kr/races/gyeonggi-suwon-half-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-26",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -317,13 +317,13 @@
         "openPrecision": "day"
       },
       "fees": "45,000원부터",
-      "note": "오늘 09:00 오픈",
+      "note": "접수 중(선착순)",
       "url": "https://jbrun31.com/",
       "listingUrl": "https://runningon.co.kr/races/jeonbuk-samiljeol-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-27",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -350,7 +350,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -375,7 +375,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -396,13 +396,13 @@
         "openPrecision": "day"
       },
       "fees": "20,000원부터",
-      "note": "접수 D-1",
+      "note": "접수 중(선착순)",
       "url": "https://hcmrt.or.kr/ko/",
       "listingUrl": "https://runningon.co.kr/races/hapcheon-cherry-blossom-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-26",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -429,7 +429,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -449,13 +449,13 @@
         "closePrecision": "day"
       },
       "fees": "80,000원부터",
-      "note": "접수 D-1",
+      "note": "접수 중",
       "url": "https://gultra100k.kr/",
       "listingUrl": "https://runningon.co.kr/races/geumgang-ultra-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-27",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -481,7 +481,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-20",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -507,7 +507,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-08-01",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -534,7 +534,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-09-11",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -560,7 +560,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-10-06",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -586,7 +586,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-27",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -611,7 +611,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-10-26",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -636,7 +636,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-10-28",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -662,7 +662,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-10-26",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -688,7 +688,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-10-01",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -708,13 +708,13 @@
         "closePrecision": "day"
       },
       "fees": "29,900원부터",
-      "note": "마감 D-5",
+      "note": "마감 D-4",
       "url": "https://runningon.co.kr/races/daejeon-bomunsan-trail-2026",
       "listingUrl": "https://runningon.co.kr/races/daejeon-bomunsan-trail-2026",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-08-28",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": false
     },
     {
@@ -740,7 +740,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-09-22",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -767,7 +767,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-10-20",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -793,7 +793,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -819,7 +819,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -845,7 +845,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -871,7 +871,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -898,7 +898,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-09-14",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -923,7 +923,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -944,13 +944,13 @@
         "closePrecision": "day"
       },
       "fees": "60,000원부터",
-      "note": "마감 D-6",
+      "note": "마감 D-5",
       "url": "https://bamseom.com",
       "listingUrl": "https://runningon.co.kr/races/bamseom-marathon-2026",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-07-24",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -976,7 +976,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": false
     },
     {
@@ -1003,109 +1003,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-23",
-      "lastChecked": "2026-11-30",
-      "official": true
-    },
-    {
-      "id": "feed-https-runfinder-kr-race-view-php-id-16602",
-      "name": "2026 황영조 로드레이스",
-      "date": "2026-12-06",
-      "weekday": "일",
-      "place": "정서진 아라타워,",
-      "distances": [
-        "하프",
-        "10km"
-      ],
-      "window": {
-        "openAt": "2026-08-14T00:00:00+09:00",
-        "closeAt": "2026-12-01T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "공고 확인",
-      "url": "http://roadracing.co.kr/",
-      "listingUrl": "https://runfinder.kr/race_view.php?id=16602",
-      "sourceName": "런파인더",
-      "curated": false,
-      "firstSeen": "2026-11-24",
-      "lastChecked": "2026-11-30",
-      "official": true
-    },
-    {
-      "id": "feed-https-runfinder-kr-race-view-php-id-16617",
-      "name": "2026 슬로우런마라톤(a.k.a. 동계훈련)",
-      "date": "2026-12-20",
-      "weekday": "일",
-      "place": "상암동 월드컵공원 평화의 광장,",
-      "distances": [
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-09-20T00:00:00+09:00",
-        "closeAt": "2026-12-01T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "공고 확인",
-      "url": "http://slowrun.kr",
-      "listingUrl": "https://runfinder.kr/race_view.php?id=16617",
-      "sourceName": "런파인더",
-      "curated": false,
-      "firstSeen": "2026-09-20",
-      "lastChecked": "2026-11-30",
-      "official": true
-    },
-    {
-      "id": "feed-https-runfinder-kr-race-view-php-id-44186",
-      "name": "2027 경기수원국제하프마라톤",
-      "date": "2027-02-28",
-      "weekday": "일",
-      "place": "수원종합운동장,",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-11-20T00:00:00+09:00",
-        "closeAt": "2026-12-01T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "공고 확인",
-      "url": "http://ggimarathon.com",
-      "listingUrl": "https://runfinder.kr/race_view.php?id=44186",
-      "sourceName": "런파인더",
-      "curated": false,
-      "firstSeen": "2026-11-23",
-      "lastChecked": "2026-11-30",
-      "official": true
-    },
-    {
-      "id": "feed-https-runfinder-kr-race-view-php-id-31188",
-      "name": "2027 인천k-마라톤",
-      "date": "2027-04-11",
-      "weekday": "일",
-      "place": "인천아시아드주경기장(예정),",
-      "distances": [
-        "풀",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-11-10T00:00:00+09:00",
-        "closeAt": "2026-12-01T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "공고 확인",
-      "url": "http://k-player.or.kr/incheon2027",
-      "listingUrl": "https://runfinder.kr/race_view.php?id=31188",
-      "sourceName": "런파인더",
-      "curated": false,
-      "firstSeen": "2026-11-23",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -1130,7 +1028,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-11-24",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -1155,7 +1053,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-11-27",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -1179,7 +1077,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-11-24",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -1203,7 +1101,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -1229,7 +1127,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-10-20",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "official": true
     },
     {
@@ -1253,7 +1151,111 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
+      "official": true
+    },
+    {
+      "id": "feed-https-runfinder-kr-race-view-php-id-44191",
+      "name": "2027 부산다대포마라톤",
+      "date": "2027-03-14",
+      "weekday": "일",
+      "place": "부산 다대포해변공원 도로 앞,",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-11-17T00:00:00+09:00",
+        "closeAt": "2026-12-06T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "url": "http://dadaeporun.kr",
+      "listingUrl": "https://runfinder.kr/race_view.php?id=44191",
+      "sourceName": "런파인더",
+      "curated": false,
+      "firstSeen": "2026-11-30",
+      "lastChecked": "2026-12-01",
+      "official": true
+    },
+    {
+      "id": "feed-https-runfinder-kr-race-view-php-id-16609",
+      "name": "제3회 긍정의힘 마라톤",
+      "date": "2026-12-12",
+      "weekday": "토",
+      "place": "신정교 하부 영롱이 억새구장,",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-08-30T00:00:00+09:00",
+        "closeAt": "2026-12-07T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "url": "http://www.powerrun.kr/",
+      "listingUrl": "https://runfinder.kr/race_view.php?id=16609",
+      "sourceName": "런파인더",
+      "curated": false,
+      "firstSeen": "2026-12-01",
+      "lastChecked": "2026-12-01",
+      "official": true
+    },
+    {
+      "id": "feed-https-runfinder-kr-race-view-php-id-16014",
+      "name": "제5회 밤섬 마라톤",
+      "date": "2026-12-13",
+      "weekday": "일",
+      "place": "상암월드컵공원 평화광장,",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-08-07T00:00:00+09:00",
+        "closeAt": "2026-12-07T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "url": "http://bamseom.com/",
+      "listingUrl": "https://runfinder.kr/race_view.php?id=16014",
+      "sourceName": "런파인더",
+      "curated": false,
+      "firstSeen": "2026-12-01",
+      "lastChecked": "2026-12-01",
+      "official": true
+    },
+    {
+      "id": "feed-https-runfinder-kr-race-view-php-id-23512",
+      "name": "2027 제11회 새해일출런",
+      "date": "2027-01-01",
+      "weekday": "금",
+      "place": "신정교하부육상트랙구장,",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-10-28T00:00:00+09:00",
+        "closeAt": "2026-12-09T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "url": "http://www.xn--zl2bt5ndwfh3g20k.kr/",
+      "listingUrl": "https://runfinder.kr/race_view.php?id=23512",
+      "sourceName": "런파인더",
+      "curated": false,
+      "firstSeen": "2026-12-01",
+      "lastChecked": "2026-12-01",
       "official": true
     }
   ]
