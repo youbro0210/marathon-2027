@@ -1,12 +1,12 @@
 {
-  "collectedAt": "2026-12-05T20:00:32.503Z",
+  "collectedAt": "2026-12-06T06:19:59.072Z",
   "sources": [
     {
       "name": "러닝온",
       "url": "https://runningon.co.kr/rss.xml",
       "ok": true,
-      "races": 34,
-      "note": "RSS 34건, 공식 링크 30건"
+      "races": 37,
+      "note": "RSS 37건, 공식 링크 32건"
     },
     {
       "name": "런파인더",
@@ -39,6 +39,210 @@
     }
   ],
   "races": [
+    {
+      "id": "feed-on-co-kr-races-gyeongju-namsan-tongpo-trail-2026",
+      "name": "경주남산-통포트레일런",
+      "date": "2026-12-27",
+      "weekday": "일",
+      "place": "경북 경주 남산 통일전 주차장",
+      "distances": [
+        "18km",
+        "10km"
+      ],
+      "window": {
+        "openAt": "2026-12-26T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "29,800원부터",
+      "note": "접수 중",
+      "url": "https://runningon.co.kr/races/gyeongju-namsan-tongpo-trail-2026",
+      "listingUrl": "https://runningon.co.kr/races/gyeongju-namsan-tongpo-trail-2026",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-26",
+      "lastChecked": "2026-12-06",
+      "official": false
+    },
+    {
+      "id": "feed-ttps-runningon-co-kr-races-saehae-ilchulrun-2027",
+      "name": "2027 새해일출런",
+      "date": "2027-01-01",
+      "weekday": "금",
+      "place": "서울 신정교하부육상트랙구장",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-10-28T00:00:00+09:00",
+        "closeAt": "2026-12-15T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "50,000원부터",
+      "note": "접수 중",
+      "url": "http://xn--zl2bt5ndwfh3g20k.kr/",
+      "listingUrl": "https://runningon.co.kr/races/saehae-ilchulrun-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-30",
+      "lastChecked": "2026-12-06",
+      "official": true
+    },
+    {
+      "id": "feed--runningon-co-kr-races-seoul-bulamsan-trail-2027",
+      "name": "2027 서울 불암산트레일",
+      "date": "2027-01-09",
+      "weekday": "토",
+      "place": "서울 불암산관리사무소 주차장",
+      "distances": [
+        "12km"
+      ],
+      "window": {
+        "openAt": "2027-01-08T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "30,500원부터",
+      "note": "접수 중",
+      "url": "https://runningon.co.kr/races/seoul-bulamsan-trail-2027",
+      "listingUrl": "https://runningon.co.kr/races/seoul-bulamsan-trail-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-27",
+      "lastChecked": "2026-12-06",
+      "official": false
+    },
+    {
+      "id": "feed-kr-races-gwangju-mudeungsan-myeongpum-trail-2027",
+      "name": "2027 광주 무등산트레일런",
+      "date": "2027-01-17",
+      "weekday": "일",
+      "place": "광주 무등산국립공원 증심사 버스종점 위(표지석 앞)",
+      "distances": [
+        "20km",
+        "12km"
+      ],
+      "window": {
+        "openAt": "2027-01-16T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "31,500원부터",
+      "note": "접수 중",
+      "url": "https://runningon.co.kr/races/gwangju-mudeungsan-myeongpum-trail-2027",
+      "listingUrl": "https://runningon.co.kr/races/gwangju-mudeungsan-myeongpum-trail-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-27",
+      "lastChecked": "2026-12-06",
+      "official": false
+    },
+    {
+      "id": "feed-r-races-hwaseong-gungpyeong-winter-training-2027",
+      "name": "2027 화성 궁평항 동계훈련 마라톤대회",
+      "date": "2027-01-30",
+      "weekday": "토",
+      "place": "경기 화성특례시 궁평항 에코팜 테마파크",
+      "distances": [
+        "32km",
+        "하프",
+        "10km"
+      ],
+      "window": {
+        "openAt": null,
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "60,000원부터",
+      "note": "접수 중(선착순)",
+      "url": "https://kihogprun.co.kr/",
+      "listingUrl": "https://runningon.co.kr/races/hwaseong-gungpyeong-winter-training-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-26",
+      "lastChecked": "2026-12-06",
+      "official": true
+    },
+    {
+      "id": "feed-gon-co-kr-races-ahn-junggeun-peace-marathon-2027",
+      "name": "제15회 안중근 평화 마라톤 대회",
+      "date": "2027-03-07",
+      "weekday": "일",
+      "place": "서울 여의도한강공원 물빛광장",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2027-02-28T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "50,000원부터",
+      "note": "접수 중",
+      "url": "https://ajgrun.kr",
+      "listingUrl": "https://runningon.co.kr/races/ahn-junggeun-peace-marathon-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "official": true
+    },
+    {
+      "id": "feed-https-runningon-co-kr-races-korea-open-race-2027",
+      "name": "2027 제5회 코리아오픈레이스",
+      "date": "2027-03-13",
+      "weekday": "토",
+      "place": "서울 뚝섬한강공원 수변광장",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": null,
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "45,000원부터",
+      "note": "접수 일정 추후 공지",
+      "url": "http://koreaopenrace.com/dorun/",
+      "listingUrl": "https://runningon.co.kr/races/korea-open-race-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "official": true
+    },
+    {
+      "id": "feed-ttps-runningon-co-kr-races-gimje-trail-race-2027",
+      "name": "제2회 김제트레일레이스",
+      "date": "2027-04-10",
+      "weekday": "토",
+      "place": "전북 김제 카페선암리",
+      "distances": [
+        "40km",
+        "20km"
+      ],
+      "window": {
+        "openAt": null,
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "공고 확인",
+      "note": "접수 일정 추후 공지",
+      "url": "https://srtrail.kr/",
+      "listingUrl": "https://runningon.co.kr/races/gimje-trail-race-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "official": true
+    },
     {
       "id": "feed-ps-runningon-co-kr-races-bongdam-alps-trail-2026",
       "name": "2026 봉담알프스 트레일 러닝 대회",
@@ -796,134 +1000,6 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-12-06",
-      "official": false
-    },
-    {
-      "id": "feed-s-runningon-co-kr-races-season-end-marathon-2026",
-      "name": "2026 시즌마감마라톤대회",
-      "date": "2026-12-13",
-      "weekday": "일",
-      "place": "인천 인천아시아드경기장 북측 광장",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-10-20T00:00:00+09:00",
-        "closeAt": "2026-11-28T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "65,000원부터",
-      "note": "접수 마감",
-      "url": "https://42195race.com/",
-      "listingUrl": "https://runningon.co.kr/races/season-end-marathon-2026",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-23",
-      "lastChecked": "2026-12-06",
-      "official": true
-    },
-    {
-      "id": "feed-on-co-kr-races-gyeongju-namsan-tongpo-trail-2026",
-      "name": "경주남산-통포트레일런",
-      "date": "2026-12-27",
-      "weekday": "일",
-      "place": "경북 경주 남산 통일전 주차장",
-      "distances": [
-        "18km",
-        "10km"
-      ],
-      "window": {
-        "openAt": "2026-12-26T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "29,800원부터",
-      "note": "접수 중",
-      "url": "https://runningon.co.kr/races/gyeongju-namsan-tongpo-trail-2026",
-      "listingUrl": "https://runningon.co.kr/races/gyeongju-namsan-tongpo-trail-2026",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-26",
-      "lastChecked": "2026-12-06",
-      "official": false
-    },
-    {
-      "id": "feed-ttps-runningon-co-kr-races-saehae-ilchulrun-2027",
-      "name": "2027 새해일출런",
-      "date": "2027-01-01",
-      "weekday": "금",
-      "place": "서울 신정교하부육상트랙구장",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-10-28T00:00:00+09:00",
-        "closeAt": "2026-12-09T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "50,000원부터",
-      "note": "마감 D-2",
-      "url": "http://xn--zl2bt5ndwfh3g20k.kr/",
-      "listingUrl": "https://runningon.co.kr/races/saehae-ilchulrun-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-30",
-      "lastChecked": "2026-12-06",
-      "official": true
-    },
-    {
-      "id": "feed-ningon-co-kr-races-sunyang-maenmom-marathon-2027",
-      "name": "2027 선양 맨몸마라톤",
-      "date": "2027-01-01",
-      "weekday": "금",
-      "place": "대전 대전 엑스포과학공원 물빛광장(한빛탑 앞 광장)",
-      "distances": [
-        "7km"
-      ],
-      "window": {
-        "openAt": "2026-11-09T00:00:00+09:00",
-        "closeAt": "2026-11-23T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "30,000원부터",
-      "note": "접수 마감",
-      "url": "https://www.djmmrun.co.kr/",
-      "listingUrl": "https://runningon.co.kr/races/sunyang-maenmom-marathon-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-23",
-      "lastChecked": "2026-12-06",
-      "official": true
-    },
-    {
-      "id": "feed--runningon-co-kr-races-seoul-bulamsan-trail-2027",
-      "name": "2027 서울 불암산트레일",
-      "date": "2027-01-09",
-      "weekday": "토",
-      "place": "서울 불암산관리사무소 주차장",
-      "distances": [
-        "12km"
-      ],
-      "window": {
-        "openAt": "2027-01-08T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "30,500원부터",
-      "note": "접수 중",
-      "url": "https://runningon.co.kr/races/seoul-bulamsan-trail-2027",
-      "listingUrl": "https://runningon.co.kr/races/seoul-bulamsan-trail-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-27",
       "lastChecked": "2026-12-06",
       "official": false
     },
