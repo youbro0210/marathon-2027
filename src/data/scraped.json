@@ -1,12 +1,12 @@
 {
-  "collectedAt": "2026-12-08T17:49:43.429Z",
+  "collectedAt": "2026-12-09T03:24:18.317Z",
   "sources": [
     {
       "name": "러닝온",
       "url": "https://runningon.co.kr/rss.xml",
       "ok": true,
-      "races": 33,
-      "note": "RSS 33건, 공식 링크 29건"
+      "races": 35,
+      "note": "RSS 35건, 공식 링크 27건"
     },
     {
       "name": "런파인더",
@@ -40,32 +40,6 @@
   ],
   "races": [
     {
-      "id": "feed-runningon-co-kr-races-seongnam-heritage-run-2026",
-      "name": "2026 성남 헤리티지 런",
-      "date": "2026-12-12",
-      "weekday": "토",
-      "place": "경기 탄천종합운동장",
-      "distances": [
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-10-22T00:00:00+09:00",
-        "closeAt": "2026-12-11T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "40,000원부터",
-      "note": "마감 D-1",
-      "url": "https://charun.co.kr/",
-      "listingUrl": "https://runningon.co.kr/races/seongnam-heritage-run-2026",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-10-22",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
       "id": "feed-runningon-co-kr-races-iljasan-trail-running-2026",
       "name": "2026 제2회 일자산 트레일러닝대회",
       "date": "2026-12-13",
@@ -90,6 +64,791 @@
       "firstSeen": "2026-11-29",
       "lastChecked": "2026-12-09",
       "official": false
+    },
+    {
+      "id": "feed-s-runningon-co-kr-races-season-end-marathon-2026",
+      "name": "2026 시즌마감마라톤대회",
+      "date": "2026-12-13",
+      "weekday": "일",
+      "place": "인천 인천아시아드경기장 북측 광장",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-10-20T00:00:00+09:00",
+        "closeAt": "2026-11-28T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "65,000원부터",
+      "note": "접수 마감",
+      "url": "https://42195race.com/",
+      "listingUrl": "https://runningon.co.kr/races/season-end-marathon-2026",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-23",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-s-runningon-co-kr-races-winter-kingdom-race-2026",
+      "name": "2026 대한육상연맹과 함께하는 겨울왕국레이스",
+      "date": "2026-12-13",
+      "weekday": "일",
+      "place": "서울 안양천 신정교 하부 육상트랙구장",
+      "distances": [
+        "10km",
+        "3km"
+      ],
+      "window": {
+        "openAt": "2026-11-04T00:00:00+09:00",
+        "closeAt": "2026-11-12T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "10,000원부터",
+      "note": "접수 마감",
+      "url": "https://www.instagram.com/krc_kor/",
+      "listingUrl": "https://runningon.co.kr/races/winter-kingdom-race-2026",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed--runningon-co-kr-races-geumsan-yearend-free-2026",
+      "name": "2026 금산 송년 무료 초청 마라톤 축제",
+      "date": "2026-12-19",
+      "weekday": "토",
+      "place": "충남 금산인삼엑스포주차장",
+      "distances": [
+        "풀",
+        "20km",
+        "10km",
+        "4km"
+      ],
+      "window": {
+        "openAt": "2026-11-24T00:00:00+09:00",
+        "closeAt": "2026-12-02T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "5,000원부터",
+      "note": "접수 마감",
+      "url": "https://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478",
+      "listingUrl": "https://runningon.co.kr/races/geumsan-yearend-free-2026",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-27",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-ngon-co-kr-races-jeonmahyeop-newyear-winter-2027",
+      "name": "2027 전마협 새해 동계 마라톤대회",
+      "date": "2027-01-10",
+      "weekday": "일",
+      "place": "충남 금산세계인삼엑스포 주차장",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-10-12T00:00:00+09:00",
+        "closeAt": "2026-12-31T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "35,000원부터",
+      "note": "접수 중",
+      "url": "https://mara1080.com/event/2c881231-b5dd-4ae8-a587-c02d539566af",
+      "listingUrl": "https://runningon.co.kr/races/jeonmahyeop-newyear-winter-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-23",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-https-runningon-co-kr-races-jeju-10km-2027",
+      "name": "2027 전국마라톤협회 제주 10km 마라톤",
+      "date": "2027-01-24",
+      "weekday": "일",
+      "place": "제주 서귀포 효돈 축구공원 (예정)",
+      "distances": [
+        "10km"
+      ],
+      "window": {
+        "openAt": "2026-11-30T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "50,000원부터",
+      "note": "정원 마감",
+      "url": "https://mara1080.com/event/15658a1d-d102-42e7-8123-9e20c73aa767",
+      "listingUrl": "https://runningon.co.kr/races/jeju-10km-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-23",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-ngon-co-kr-races-daegwallyeong-winter-trail-2027",
+      "name": "2027 대관령 시리즈 겨울편 in 하늘목장 트레일런&amp;트레킹",
+      "date": "2027-01-30",
+      "weekday": "토",
+      "place": "강원 대관령 하늘목장",
+      "distances": [
+        "11km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-11-23T00:00:00+09:00",
+        "closeAt": "2027-01-09T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "50,000원부터",
+      "note": "접수 중",
+      "url": "https://daegwallyeongrun.com/ko/races/go-winter",
+      "listingUrl": "https://runningon.co.kr/races/daegwallyeong-winter-trail-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-on-co-kr-races-daegwallyeong-naked-marathon-2027",
+      "name": "2027 평창 대관령 알몸 마라톤대회",
+      "date": "2027-01-31",
+      "weekday": "일",
+      "place": "강원 대관령눈꽃축제장",
+      "distances": [
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-11-19T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "50,000원부터",
+      "note": "접수 중(선착순)",
+      "url": "https://mara1080.com/event/d243ad5f-f193-4e72-9c7e-c46969437cf8",
+      "listingUrl": "https://runningon.co.kr/races/daegwallyeong-naked-marathon-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-23",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-https-runningon-co-kr-races-goheung-nuriho-2027",
+      "name": "2027 전마협 고흥 누리호 마라톤대회",
+      "date": "2027-02-13",
+      "weekday": "토",
+      "place": "전남 고흥만 수변노을공원",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-10-16T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "35,000원부터",
+      "note": "접수 중(선착순)",
+      "url": "https://mara1080.com/event/c0c0a4a4-eb54-4f93-a0b8-f21d9b2bd168",
+      "listingUrl": "https://runningon.co.kr/races/goheung-nuriho-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-nningon-co-kr-races-cheongju-musimcheon-sat-2027",
+      "name": "2027 전마협 청주 무심천 투데이 마라톤대회 (토)",
+      "date": "2027-02-20",
+      "weekday": "토",
+      "place": "충북 청주 무심천 롤러스케이트장",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-09-16T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "35,000원부터",
+      "note": "접수 중(선착순)",
+      "url": "https://mara1080.com/event/3a1225a6-b473-4fb7-8f26-cda304cff617",
+      "listingUrl": "https://runningon.co.kr/races/cheongju-musimcheon-sat-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-ingon-co-kr-races-cheongju-musimcheon-noeul-2027",
+      "name": "2027 전마협 청주 무심천 노을 마라톤대회 (토)",
+      "date": "2027-02-20",
+      "weekday": "토",
+      "place": "충북 청주 무심천 롤러스케이트장",
+      "distances": [
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-12-30T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "35,000원부터",
+      "note": "접수 중",
+      "url": "https://mara1080.com/event/b8949d3b-ed3e-4cc5-86d1-49f7e1b02546",
+      "listingUrl": "https://runningon.co.kr/races/cheongju-musimcheon-noeul-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-27",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-nningon-co-kr-races-cheongju-musimcheon-sun-2027",
+      "name": "2027 전마협 청주 무심천 투데이 마라톤대회 (일)",
+      "date": "2027-02-21",
+      "weekday": "일",
+      "place": "충북 청주 무심천 롤러스케이트장",
+      "distances": [
+        "풀",
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-09-17T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "35,000원부터",
+      "note": "접수 중(선착순)",
+      "url": "https://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc15",
+      "listingUrl": "https://runningon.co.kr/races/cheongju-musimcheon-sun-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-n-co-kr-races-moneytoday-samiljeol-marathon-2027",
+      "name": "2027 머니투데이방송 삼일절 마라톤",
+      "date": "2027-03-01",
+      "weekday": "월",
+      "place": "서울 뚝섬한강공원 수변무대",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-11-05T00:00:00+09:00",
+        "closeAt": "2026-12-09T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "35,000원부터",
+      "note": "접수 마감",
+      "url": "https://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7d9",
+      "listingUrl": "https://runningon.co.kr/races/moneytoday-samiljeol-marathon-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-30",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-ps-runningon-co-kr-races-muju-bandibul-half-2027",
+      "name": "2027 무주 반딧불 하프마라톤대회",
+      "date": "2027-03-07",
+      "weekday": "일",
+      "place": "전북 무주 등나무운동장",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2027-01-31T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "25,000원부터",
+      "note": "접수 중",
+      "url": "https://mara1080.com/event/6b68a627-24cf-4844-ac1d-9358b2a54227",
+      "listingUrl": "https://runningon.co.kr/races/muju-bandibul-half-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-nningon-co-kr-races-geumsan-insam-wellbeing-2027",
+      "name": "2027 금산 인삼 웰빙 마라톤대회",
+      "date": "2027-03-13",
+      "weekday": "토",
+      "place": "충남 금산인삼엑스포주차장",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2027-01-31T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "15,000원부터",
+      "note": "접수 중",
+      "url": "https://mara1080.com/event/6397382b-be8d-4aee-b724-68f9fad03f29",
+      "listingUrl": "https://runningon.co.kr/races/geumsan-insam-wellbeing-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-27",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-https-runningon-co-kr-races-namsan-ujeong-2027",
+      "name": "2027 산불예방 남산 우정마라톤",
+      "date": "2027-03-14",
+      "weekday": "일",
+      "place": "서울 동대입구역 6번 출구",
+      "distances": [
+        "15km",
+        "8km"
+      ],
+      "window": {
+        "openAt": "2026-03-22T00:00:00+09:00",
+        "closeAt": "2027-03-11T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "60,000원부터",
+      "note": "접수 중",
+      "url": "https://runningon.co.kr/races/namsan-ujeong-2027",
+      "listingUrl": "https://runningon.co.kr/races/namsan-ujeong-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-03-22",
+      "lastChecked": "2026-12-09",
+      "official": false
+    },
+    {
+      "id": "feed-unningon-co-kr-races-busan-dadaepo-marathon-2027",
+      "name": "2027 부산 다대포 마라톤 대회",
+      "date": "2027-03-14",
+      "weekday": "일",
+      "place": "부산 다대포해수욕장 일원",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-11-17T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "40,000원부터",
+      "note": "접수 중(선착순)",
+      "url": "https://dadaeporun.kr",
+      "listingUrl": "https://runningon.co.kr/races/busan-dadaepo-marathon-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-26",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-nningon-co-kr-races-icheon-ceramic-marathon-2027",
+      "name": "제28회 이천 도자기 마라톤대회",
+      "date": "2027-03-14",
+      "weekday": "일",
+      "place": "경기 이천종합운동장",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2027-02-28T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "35,000원부터",
+      "note": "접수 중",
+      "url": "https://mara1080.com/event/2b3a03c4-4fc6-4d34-8a33-2449fafcaa23",
+      "listingUrl": "https://runningon.co.kr/races/icheon-ceramic-marathon-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-runningon-co-kr-races-pohang-steel-marathon-2027",
+      "name": "2027 제11회 포항철강마라톤",
+      "date": "2027-03-20",
+      "weekday": "토",
+      "place": "경북 송도해수욕장 일원",
+      "distances": [
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2027-01-04T00:00:00+09:00",
+        "closeAt": "2027-02-01T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "note": "접수 예정",
+      "url": "http://phsteelrun.com/",
+      "listingUrl": "https://runningon.co.kr/races/pohang-steel-marathon-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-27",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed--runningon-co-kr-races-yeonggwang-gwangpung-2027",
+      "name": "제3회 영광 광풍 마라톤대회",
+      "date": "2027-03-28",
+      "weekday": "일",
+      "place": "전남 영광스포티움",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-09-17T00:00:00+09:00",
+        "closeAt": "2027-01-01T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "20,000원부터",
+      "note": "접수 중",
+      "url": "https://mara1080.com/event/92394e8e-a27c-4c3a-b286-7233340a9e7a",
+      "listingUrl": "https://runningon.co.kr/races/yeonggwang-gwangpung-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-30",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-unningon-co-kr-races-pohang-tongil-marathon-2027",
+      "name": "2027 통일기원포항마라톤",
+      "date": "2027-04-25",
+      "weekday": "일",
+      "place": "경북 포항종합운동장",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-12-17T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "공고 확인",
+      "note": "접수 예정",
+      "url": "https://www.phrun.co.kr/",
+      "listingUrl": "https://runningon.co.kr/races/pohang-tongil-marathon-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-29",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-ingon-co-kr-races-sawe-invitational-geumsan-2027",
+      "name": "사바스티안 사웨 월드 레코드 금산 국제 마라톤 축제 2027",
+      "date": "2027-05-15",
+      "weekday": "토",
+      "place": "충남 금산세계인삼엑스포광장",
+      "distances": [
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": null,
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "50,000원부터",
+      "note": "접수 일정 추후 공지",
+      "url": "https://mara1080.com/event/ccf77de8-1b14-4170-afcb-c2eeaee1a78d",
+      "listingUrl": "https://runningon.co.kr/races/sawe-invitational-geumsan-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-05",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-tps-runningon-co-kr-races-jirisan-utmb-itra-2027",
+      "name": "2027 제39회 지리산 UTMB INDEX/ITRA 인증 대회",
+      "date": "2027-05-16",
+      "weekday": "일",
+      "place": "전남 구례 화엄사주차장",
+      "distances": [
+        "48km",
+        "40km",
+        "34km",
+        "21km"
+      ],
+      "window": {
+        "openAt": "2026-05-25T00:00:00+09:00",
+        "closeAt": "2027-05-01T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "100,000원부터",
+      "note": "접수 중",
+      "url": "https://runningon.co.kr/races/jirisan-utmb-itra-2027",
+      "listingUrl": "https://runningon.co.kr/races/jirisan-utmb-itra-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "official": false
+    },
+    {
+      "id": "feed-ps-runningon-co-kr-races-saebyeok-gangbyeon-2027",
+      "name": "희망드림 제24회 새벽강변 국제마라톤",
+      "date": "2027-05-23",
+      "weekday": "일",
+      "place": "서울 여의도 한강 물빛광장",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2027-01-25T00:00:00+09:00",
+        "closeAt": "2027-02-27T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "note": "접수 예정",
+      "url": "https://amarunsb.com/",
+      "listingUrl": "https://runningon.co.kr/races/saebyeok-gangbyeon-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-29",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-ingon-co-kr-races-namhansanseong-1222-trail-2027",
+      "name": "2027 남한산성 1222계단 Trail Running",
+      "date": "2027-06-06",
+      "weekday": "일",
+      "place": "서울 마천역 1번 출구",
+      "distances": [
+        "15km",
+        "8km"
+      ],
+      "window": {
+        "openAt": "2026-06-01T00:00:00+09:00",
+        "closeAt": "2027-05-01T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "50,000원부터",
+      "note": "접수 중",
+      "url": "https://runningon.co.kr/races/namhansanseong-1222-trail-2027",
+      "listingUrl": "https://runningon.co.kr/races/namhansanseong-1222-trail-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "official": false
+    },
+    {
+      "id": "feed--co-kr-races-ansan-inwangsan-bugaksan-trail-2027",
+      "name": "2027 안산·인왕산·북악산 트레일런",
+      "date": "2027-07-04",
+      "weekday": "일",
+      "place": "서울 신촌 연세대 건너편 굴다리",
+      "distances": [
+        "11km"
+      ],
+      "window": {
+        "openAt": "2026-07-01T00:00:00+09:00",
+        "closeAt": "2027-06-16T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "40,000원부터",
+      "note": "접수 중",
+      "url": "https://runningon.co.kr/races/ansan-inwangsan-bugaksan-trail-2027",
+      "listingUrl": "https://runningon.co.kr/races/ansan-inwangsan-bugaksan-trail-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "official": false
+    },
+    {
+      "id": "feed-r-races-cheonggye-beombawi-inreungsan-trail-2027",
+      "name": "2027 제8회 청계·범바위·인릉산 트레일런",
+      "date": "2027-07-25",
+      "weekday": "일",
+      "place": "서울 양재동 양곡도매시장 입구",
+      "distances": [
+        "21km",
+        "8km"
+      ],
+      "window": {
+        "openAt": "2026-06-20T00:00:00+09:00",
+        "closeAt": "2027-06-01T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "45,000원부터",
+      "note": "접수 중",
+      "url": "https://runningon.co.kr/races/cheonggye-beombawi-inreungsan-trail-2027",
+      "listingUrl": "https://runningon.co.kr/races/cheonggye-beombawi-inreungsan-trail-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "official": false
+    },
+    {
+      "id": "feed-nningon-co-kr-races-jirisan-kimwangi-jongju-2027",
+      "name": "2027 제40회 김완기배 지리산 종주",
+      "date": "2027-08-15",
+      "weekday": "일",
+      "place": "전남 구례 화엄사주차장",
+      "distances": [
+        "48km",
+        "40km",
+        "34km",
+        "21km"
+      ],
+      "window": {
+        "openAt": "2026-08-16T00:00:00+09:00",
+        "closeAt": "2027-08-01T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "100,000원부터",
+      "note": "접수 중",
+      "url": "https://runningon.co.kr/races/jirisan-kimwangi-jongju-2027",
+      "listingUrl": "https://runningon.co.kr/races/jirisan-kimwangi-jongju-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "official": false
+    },
+    {
+      "id": "feed-runningon-co-kr-races-seorak-gongnyong-utmb-2027",
+      "name": "2027 설악산 공룡능선 울트라트레일 (UTMB INDEX·ITRA)",
+      "date": "2027-09-26",
+      "weekday": "일",
+      "place": "강원 한계령휴게소",
+      "distances": [
+        "27km",
+        "22km"
+      ],
+      "window": {
+        "openAt": "2026-09-10T00:00:00+09:00",
+        "closeAt": "2027-08-16T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "80,000원부터",
+      "note": "접수 중",
+      "url": "https://runningon.co.kr/races/seorak-gongnyong-utmb-2027",
+      "listingUrl": "https://runningon.co.kr/races/seorak-gongnyong-utmb-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "official": false
+    },
+    {
+      "id": "feed-gon-co-kr-races-yonhap-hanam-trail-festival-2026",
+      "name": "2026 연합뉴스 하남 국제 트레일런 페스티벌",
+      "date": "2026-12-12",
+      "weekday": "토",
+      "place": "경기 미사경정공원 및 하남시 일대",
+      "distances": [
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-10-08T00:00:00+09:00",
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "공고 확인",
+      "note": "정원 마감",
+      "url": "https://yhitf.co.kr/",
+      "listingUrl": "https://runningon.co.kr/races/yonhap-hanam-trail-festival-2026",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-10-08",
+      "lastChecked": "2026-12-09",
+      "official": true
+    },
+    {
+      "id": "feed-runningon-co-kr-races-seongnam-heritage-run-2026",
+      "name": "2026 성남 헤리티지 런",
+      "date": "2026-12-12",
+      "weekday": "토",
+      "place": "경기 탄천종합운동장",
+      "distances": [
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-10-22T00:00:00+09:00",
+        "closeAt": "2026-12-11T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "40,000원부터",
+      "note": "마감 D-1",
+      "url": "https://charun.co.kr/",
+      "listingUrl": "https://runningon.co.kr/races/seongnam-heritage-run-2026",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-10-22",
+      "lastChecked": "2026-12-09",
+      "official": true
     },
     {
       "id": "feed-ttps-runningon-co-kr-races-saehae-ilchulrun-2027",
@@ -195,706 +954,6 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-tps-runningon-co-kr-races-goguryeo-marathon-2027",
-      "name": "2027 고구려마라톤",
-      "date": "2027-02-21",
-      "weekday": "일",
-      "place": "서울 성북구 우이천 다목적광장",
-      "distances": [
-        "풀",
-        "32km",
-        "하프",
-        "10km"
-      ],
-      "window": {
-        "openAt": "2026-12-08T00:00:00+09:00",
-        "closeAt": "2027-01-23T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "50,000원부터",
-      "note": "접수 중",
-      "url": "https://runable.me/comp/21523",
-      "listingUrl": "https://runningon.co.kr/races/goguryeo-marathon-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-05",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed--races-changnyeong-bugok-hotspring-marathon-2027",
-      "name": "제21회 창녕부곡온천마라톤대회",
-      "date": "2027-03-13",
-      "weekday": "토",
-      "place": "경남 창녕스포츠파크 5구장 (창녕군 부곡면)",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-12-07T00:00:00+09:00",
-        "closeAt": "2027-01-09T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "25,000원부터",
-      "note": "정원 마감",
-      "url": "https://cngmarathon.co.kr/ko/",
-      "listingUrl": "https://runningon.co.kr/races/changnyeong-bugok-hotspring-marathon-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-24",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-unningon-co-kr-races-busan-dadaepo-marathon-2027",
-      "name": "2027 부산 다대포 마라톤 대회",
-      "date": "2027-03-14",
-      "weekday": "일",
-      "place": "부산 다대포해수욕장 일원",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-11-17T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "40,000원부터",
-      "note": "접수 중(선착순)",
-      "url": "https://dadaeporun.kr",
-      "listingUrl": "https://runningon.co.kr/races/busan-dadaepo-marathon-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-26",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-nningon-co-kr-races-icheon-ceramic-marathon-2027",
-      "name": "제28회 이천 도자기 마라톤대회",
-      "date": "2027-03-14",
-      "weekday": "일",
-      "place": "경기 이천종합운동장",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2027-02-28T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "35,000원부터",
-      "note": "접수 중",
-      "url": "https://mara1080.com/event/2b3a03c4-4fc6-4d34-8a33-2449fafcaa23",
-      "listingUrl": "https://runningon.co.kr/races/icheon-ceramic-marathon-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-ttps-runningon-co-kr-races-nanum-race-busan-2027",
-      "name": "2027 나눔레이스 in 부산",
-      "date": "2027-03-14",
-      "weekday": "일",
-      "place": "부산 벡스코 제2전시장 앞 도로 출발(예정) · 부산시립미술관 앞 도착",
-      "distances": [
-        "10km"
-      ],
-      "window": {
-        "openAt": null,
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "공고 확인",
-      "note": "접수 일정 추후 공지",
-      "url": "https://k-player.or.kr/busan2027",
-      "listingUrl": "https://runningon.co.kr/races/nanum-race-busan-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-ngon-co-kr-races-asan-hope-sharing-marathon-2027",
-      "name": "2027 아산희망나눔 마라톤",
-      "date": "2027-03-21",
-      "weekday": "일",
-      "place": "충남 아산 은행나무길",
-      "distances": [
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": null,
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "공고 확인",
-      "note": "접수 일정 추후 공지",
-      "url": "https://asanhope2027.imweb.me/",
-      "listingUrl": "https://runningon.co.kr/races/asan-hope-sharing-marathon-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-nningon-co-kr-races-hapcheon-cherry-blossom-2027",
-      "name": "제26회 합천벚꽃마라톤대회",
-      "date": "2027-03-28",
-      "weekday": "일",
-      "place": "경남 합천공설운동장 및 합천 100리 벚꽃마라톤코스 일원",
-      "distances": [
-        "풀",
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-12-01T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "20,000원부터",
-      "note": "정원 마감",
-      "url": "https://hcmrt.or.kr/ko/",
-      "listingUrl": "https://runningon.co.kr/races/hapcheon-cherry-blossom-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-26",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed--runningon-co-kr-races-patagonia-jeju-trail-2027",
-      "name": "2027 파타고니아 제주국제트레일러닝",
-      "date": "2027-04-08",
-      "weekday": "목",
-      "place": "제주 추후 공지",
-      "distances": [
-        "100km",
-        "36km",
-        "10km"
-      ],
-      "window": {
-        "openAt": null,
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "공고 확인",
-      "note": "접수 일정 추후 공지",
-      "url": "https://jejutrail.com",
-      "listingUrl": "https://runningon.co.kr/races/patagonia-jeju-trail-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-ttps-runningon-co-kr-races-gimje-trail-race-2027",
-      "name": "제2회 김제트레일레이스",
-      "date": "2027-04-10",
-      "weekday": "토",
-      "place": "전북 김제 카페선암리",
-      "distances": [
-        "40km",
-        "20km"
-      ],
-      "window": {
-        "openAt": "2026-12-08T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "90,000원부터",
-      "note": "접수 중(선착순)",
-      "url": "https://srtrail.kr/",
-      "listingUrl": "https://runningon.co.kr/races/gimje-trail-race-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-06",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-unningon-co-kr-races-pohang-tongil-marathon-2027",
-      "name": "2027 통일기원포항마라톤",
-      "date": "2027-04-25",
-      "weekday": "일",
-      "place": "경북 포항종합운동장",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-12-17T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "공고 확인",
-      "note": "접수 예정",
-      "url": "https://www.phrun.co.kr/",
-      "listingUrl": "https://runningon.co.kr/races/pohang-tongil-marathon-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-29",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-ingon-co-kr-races-samsam-trailrun-uijeongbu-2027",
-      "name": "2027 삼삼트레일런 의정부",
-      "date": "2027-05-29",
-      "weekday": "토",
-      "place": "경기 의정부예총",
-      "distances": [
-        "36km",
-        "16km"
-      ],
-      "window": {
-        "openAt": "2026-12-11T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "80,000원부터",
-      "note": "접수 D-2",
-      "url": "https://samsamis.com/78",
-      "listingUrl": "https://runningon.co.kr/races/samsam-trailrun-uijeongbu-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-05",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-unningon-co-kr-races-baegyangsan-forest-run-2027",
-      "name": "2027 백양산 숲길 건강달리기 대회",
-      "date": "2027-05-30",
-      "weekday": "일",
-      "place": "부산 부산학생교육문화회관 앞 광장",
-      "distances": [
-        "21km",
-        "10km"
-      ],
-      "window": {
-        "openAt": "2027-01-01T00:00:00+09:00",
-        "closeAt": "2027-05-01T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "40,000원부터",
-      "note": "접수 예정",
-      "url": "http://www.bsama.co.kr/",
-      "listingUrl": "https://runningon.co.kr/races/baegyangsan-forest-run-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-ningon-co-kr-races-yeongdeok-beach-marathon-2027",
-      "name": "제23회 영덕해변전국마라톤대회",
-      "date": "2027-06-13",
-      "weekday": "일",
-      "place": "경북 고래불해수욕장 일원",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-12-06T00:00:00+09:00",
-        "closeAt": "2027-03-26T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "30,000원부터",
-      "note": "접수 중",
-      "url": "http://www.runmp.kr/",
-      "listingUrl": "https://runningon.co.kr/races/yeongdeok-beach-marathon-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-s-runningon-co-kr-races-asan-yisunsin-trail-2027",
-      "name": "2027 제3회 아산 이순신 트레일런",
-      "date": "2027-09-26",
-      "weekday": "일",
-      "place": "충남 장소 추후 공지",
-      "distances": [
-        "60km",
-        "46km",
-        "30km"
-      ],
-      "window": {
-        "openAt": null,
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "공고 확인",
-      "note": "접수 일정 추후 공지",
-      "url": "http://isunshintrail.com/",
-      "listingUrl": "https://runningon.co.kr/races/asan-yisunsin-trail-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-ttps-runningon-co-kr-races-bamseom-marathon-2026",
-      "name": "제5회 밤섬마라톤",
-      "date": "2026-12-13",
-      "weekday": "일",
-      "place": "서울 상암월드컵공원 평화광장",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-07-24T00:00:00+09:00",
-        "closeAt": "2026-12-07T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "60,000원부터",
-      "note": "접수 마감",
-      "url": "https://bamseom.com",
-      "listingUrl": "https://runningon.co.kr/races/bamseom-marathon-2026",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-07-24",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-nningon-co-kr-races-asan-yisunsin-run-festa-2026",
-      "name": "2026 이순신 런 페스타",
-      "date": "2026-12-13",
-      "weekday": "일",
-      "place": "충남 아산 신정호 국민관광지 야외음악당",
-      "distances": [
-        "6.4km"
-      ],
-      "window": {
-        "openAt": "2026-11-03T00:00:00+09:00",
-        "closeAt": "2026-12-07T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "10,000원부터",
-      "note": "접수 마감",
-      "url": "https://yssmarathon.com/",
-      "listingUrl": "https://runningon.co.kr/races/asan-yisunsin-run-festa-2026",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-23",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-ngon-co-kr-races-haenam-ttangkkeut-marathon-2027",
-      "name": "2027 해남땅끝 전국마라톤대회",
-      "date": "2027-02-14",
-      "weekday": "일",
-      "place": "전남 해남군 일원",
-      "distances": [
-        "풀",
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": null,
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "30,000원부터",
-      "note": "접수 일정 추후 공지",
-      "url": "https://haenammarathon.co.kr/shop/main.ubs",
-      "listingUrl": "https://runningon.co.kr/races/haenam-ttangkkeut-marathon-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-26",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-runningon-co-kr-races-pohang-steel-marathon-2027",
-      "name": "2027 제11회 포항철강마라톤",
-      "date": "2027-03-20",
-      "weekday": "토",
-      "place": "경북 송도해수욕장 일원",
-      "distances": [
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2027-01-04T00:00:00+09:00",
-        "closeAt": "2027-02-01T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "공고 확인",
-      "note": "접수 예정",
-      "url": "http://phsteelrun.com/",
-      "listingUrl": "https://runningon.co.kr/races/pohang-steel-marathon-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-27",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-on-co-kr-races-gyeongju-namsan-tongpo-trail-2026",
-      "name": "경주남산-통포트레일런",
-      "date": "2026-12-27",
-      "weekday": "일",
-      "place": "경북 경주 남산 통일전 주차장",
-      "distances": [
-        "18km",
-        "10km"
-      ],
-      "window": {
-        "openAt": "2026-12-26T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "29,800원부터",
-      "note": "접수 중",
-      "url": "https://runningon.co.kr/races/gyeongju-namsan-tongpo-trail-2026",
-      "listingUrl": "https://runningon.co.kr/races/gyeongju-namsan-tongpo-trail-2026",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-26",
-      "lastChecked": "2026-12-09",
-      "official": false
-    },
-    {
-      "id": "feed--runningon-co-kr-races-seoul-bulamsan-trail-2027",
-      "name": "2027 서울 불암산트레일",
-      "date": "2027-01-09",
-      "weekday": "토",
-      "place": "서울 불암산관리사무소 주차장",
-      "distances": [
-        "12km"
-      ],
-      "window": {
-        "openAt": "2027-01-08T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "30,500원부터",
-      "note": "접수 중",
-      "url": "https://runningon.co.kr/races/seoul-bulamsan-trail-2027",
-      "listingUrl": "https://runningon.co.kr/races/seoul-bulamsan-trail-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-27",
-      "lastChecked": "2026-12-09",
-      "official": false
-    },
-    {
-      "id": "feed-kr-races-gwangju-mudeungsan-myeongpum-trail-2027",
-      "name": "2027 광주 무등산트레일런",
-      "date": "2027-01-17",
-      "weekday": "일",
-      "place": "광주 무등산국립공원 증심사 버스종점 위(표지석 앞)",
-      "distances": [
-        "20km",
-        "12km"
-      ],
-      "window": {
-        "openAt": "2027-01-16T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "31,500원부터",
-      "note": "접수 중",
-      "url": "https://runningon.co.kr/races/gwangju-mudeungsan-myeongpum-trail-2027",
-      "listingUrl": "https://runningon.co.kr/races/gwangju-mudeungsan-myeongpum-trail-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-27",
-      "lastChecked": "2026-12-09",
-      "official": false
-    },
-    {
-      "id": "feed-r-races-hwaseong-gungpyeong-winter-training-2027",
-      "name": "2027 화성 궁평항 동계훈련 마라톤대회",
-      "date": "2027-01-30",
-      "weekday": "토",
-      "place": "경기 화성특례시 궁평항 에코팜 테마파크",
-      "distances": [
-        "32km",
-        "하프",
-        "10km"
-      ],
-      "window": {
-        "openAt": null,
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "60,000원부터",
-      "note": "접수 중(선착순)",
-      "url": "https://kihogprun.co.kr/",
-      "listingUrl": "https://runningon.co.kr/races/hwaseong-gungpyeong-winter-training-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-26",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-gon-co-kr-races-ahn-junggeun-peace-marathon-2027",
-      "name": "제15회 안중근 평화 마라톤 대회",
-      "date": "2027-03-07",
-      "weekday": "일",
-      "place": "서울 여의도한강공원 물빛광장",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2027-02-28T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "50,000원부터",
-      "note": "접수 중",
-      "url": "https://ajgrun.kr",
-      "listingUrl": "https://runningon.co.kr/races/ahn-junggeun-peace-marathon-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-06",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-https-runningon-co-kr-races-korea-open-race-2027",
-      "name": "2027 제5회 코리아오픈레이스",
-      "date": "2027-03-13",
-      "weekday": "토",
-      "place": "서울 뚝섬한강공원 수변광장",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": null,
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "45,000원부터",
-      "note": "접수 일정 추후 공지",
-      "url": "http://koreaopenrace.com/dorun/",
-      "listingUrl": "https://runningon.co.kr/races/korea-open-race-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-06",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-ps-runningon-co-kr-races-bongdam-alps-trail-2026",
-      "name": "2026 봉담알프스 트레일 러닝 대회",
-      "date": "2026-12-12",
-      "weekday": "토",
-      "place": "경기 화성시어린이문화센터 뒤 공원 (봉담읍)",
-      "distances": [
-        "16km",
-        "11km"
-      ],
-      "window": {
-        "openAt": "2026-10-26T00:00:00+09:00",
-        "closeAt": "2026-11-23T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "50,000원부터",
-      "note": "접수 마감",
-      "url": "https://link.inpock.co.kr/bdalps_2026",
-      "listingUrl": "https://runningon.co.kr/races/bongdam-alps-trail-2026",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-27",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed--runningon-co-kr-races-geumsan-yearend-free-2026",
-      "name": "2026 금산 송년 무료 초청 마라톤 축제",
-      "date": "2026-12-19",
-      "weekday": "토",
-      "place": "충남 금산인삼엑스포주차장",
-      "distances": [
-        "풀",
-        "20km",
-        "10km",
-        "4km"
-      ],
-      "window": {
-        "openAt": "2026-11-24T00:00:00+09:00",
-        "closeAt": "2026-12-02T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "5,000원부터",
-      "note": "접수 마감",
-      "url": "https://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478",
-      "listingUrl": "https://runningon.co.kr/races/geumsan-yearend-free-2026",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-27",
-      "lastChecked": "2026-12-09",
-      "official": true
-    },
-    {
-      "id": "feed-ingon-co-kr-races-sawe-invitational-geumsan-2027",
-      "name": "사바스티안 사웨 월드 레코드 금산 국제 마라톤 축제 2027",
-      "date": "2027-05-15",
-      "weekday": "토",
-      "place": "충남 금산세계인삼엑스포광장",
-      "distances": [
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": null,
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "50,000원부터",
-      "note": "접수 일정 추후 공지",
-      "url": "https://mara1080.com/event/ccf77de8-1b14-4170-afcb-c2eeaee1a78d",
-      "listingUrl": "https://runningon.co.kr/races/sawe-invitational-geumsan-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-05",
       "lastChecked": "2026-12-09",
       "official": true
     },
