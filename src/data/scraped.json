@@ -1,12 +1,12 @@
 {
-  "collectedAt": "2026-12-13T12:07:48.316Z",
+  "collectedAt": "2026-12-14T07:28:03.231Z",
   "sources": [
     {
       "name": "러닝온",
       "url": "https://runningon.co.kr/rss.xml",
       "ok": true,
-      "races": 32,
-      "note": "RSS 32건, 공식 링크 25건"
+      "races": 31,
+      "note": "RSS 31건, 공식 링크 23건"
     },
     {
       "name": "런파인더",
@@ -61,7 +61,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-26",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": false
     },
     {
@@ -82,13 +82,13 @@
         "closePrecision": "day"
       },
       "fees": "50,000원부터",
-      "note": "마감 D-1",
+      "note": "오늘 마감",
       "url": "http://xn--zl2bt5ndwfh3g20k.kr/",
       "listingUrl": "https://runningon.co.kr/races/saehae-ilchulrun-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-30",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -114,7 +114,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -138,8 +138,60 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-27",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": false
+    },
+    {
+      "id": "feed-ps-runningon-co-kr-races-animalrun-sheep-2027-01",
+      "name": "2027 애니멀런 1월 양런 (버추얼)",
+      "date": "2027-01-09",
+      "weekday": "토",
+      "place": "전국 전국 어디서나(온라인)",
+      "distances": [
+        "5km",
+        "9km"
+      ],
+      "window": {
+        "openAt": "2026-12-01T00:00:00+09:00",
+        "closeAt": "2027-01-31T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "30,000원부터",
+      "note": "접수 중",
+      "url": "https://www.animallace.com/",
+      "listingUrl": "https://runningon.co.kr/races/animalrun-sheep-2027-01",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "official": true
+    },
+    {
+      "id": "feed-ingon-co-kr-races-dangdang-husky-virtual-2027-01",
+      "name": "2027 댕댕이레이스 1월 허스키런 (버추얼)",
+      "date": "2027-01-09",
+      "weekday": "토",
+      "place": "전국 전국 어디서나(온라인)",
+      "distances": [
+        "3.5km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-12-01T00:00:00+09:00",
+        "closeAt": "2027-01-31T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "30,000원부터",
+      "note": "접수 중",
+      "url": "https://www.animallace.com/",
+      "listingUrl": "https://runningon.co.kr/races/dangdang-husky-virtual-2027-01",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "official": true
     },
     {
       "id": "feed-kr-races-gwangju-mudeungsan-myeongpum-trail-2027",
@@ -163,7 +215,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-27",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": false
     },
     {
@@ -189,7 +241,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-26",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -214,7 +266,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": false
     },
     {
@@ -242,7 +294,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-05",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -269,7 +321,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-27",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -294,7 +346,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": false
     },
     {
@@ -318,7 +370,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": false
     },
     {
@@ -344,7 +396,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-06",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -370,7 +422,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-26",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -397,7 +449,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-02",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -422,8 +474,33 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": false
+    },
+    {
+      "id": "feed-runningon-co-kr-races-seongnam-run-festival-2027",
+      "name": "2027 성남 런 페스티벌",
+      "date": "2027-04-10",
+      "weekday": "토",
+      "place": "경기 탄천종합운동장",
+      "distances": [
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": null,
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "50,000원부터",
+      "note": "접수 일정 추후 공지",
+      "url": "https://snrun.co.kr/",
+      "listingUrl": "https://runningon.co.kr/races/seongnam-run-festival-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-10",
+      "lastChecked": "2026-12-14",
+      "official": true
     },
     {
       "id": "feed-https-runningon-co-kr-races-sntr-spring-2027",
@@ -447,7 +524,34 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
+      "official": true
+    },
+    {
+      "id": "feed-tps-runningon-co-kr-races-nanum-race-yongin-2027",
+      "name": "2027 나눔 레이스 인 용인",
+      "date": "2027-04-18",
+      "weekday": "일",
+      "place": "경기 세리박 위드 용인",
+      "distances": [
+        "15km",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-12-01T00:00:00+09:00",
+        "closeAt": "2026-12-16T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "note": "마감 D-1",
+      "url": "https://nanumrun.or.kr/main.php",
+      "listingUrl": "https://runningon.co.kr/races/nanum-race-yongin-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-02",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -472,7 +576,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -492,13 +596,13 @@
         "openPrecision": "day"
       },
       "fees": "공고 확인",
-      "note": "접수 D-4",
+      "note": "접수 D-3",
       "url": "https://www.phrun.co.kr/",
       "listingUrl": "https://runningon.co.kr/races/pohang-tongil-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -525,8 +629,34 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-02",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
+    },
+    {
+      "id": "feed-ningon-co-kr-races-cheonggwang-uiwang-trail-2027",
+      "name": "2027 제25회 청광종주 의왕대간 트레일런",
+      "date": "2027-06-20",
+      "weekday": "일",
+      "place": "서울 청계산 양곡도매상 간판 아래",
+      "distances": [
+        "26km",
+        "14km"
+      ],
+      "window": {
+        "openAt": "2026-12-01T00:00:00+09:00",
+        "closeAt": "2027-06-16T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "50,000원부터",
+      "note": "접수 중",
+      "url": "https://runningon.co.kr/races/cheonggwang-uiwang-trail-2027",
+      "listingUrl": "https://runningon.co.kr/races/cheonggwang-uiwang-trail-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-12-14",
+      "lastChecked": "2026-12-14",
+      "official": false
     },
     {
       "id": "feed--runningon-co-kr-races-geumsan-yearend-free-2026",
@@ -553,7 +683,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-27",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -580,7 +710,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-23",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -604,7 +734,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-23",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -629,7 +759,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-23",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -655,7 +785,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -682,7 +812,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-26",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -708,162 +838,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-13",
-      "official": true
-    },
-    {
-      "id": "feed-ingon-co-kr-races-cheongju-musimcheon-noeul-2027",
-      "name": "2027 전마협 청주 무심천 노을 마라톤대회 (토)",
-      "date": "2027-02-20",
-      "weekday": "토",
-      "place": "충북 청주 무심천 롤러스케이트장",
-      "distances": [
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-12-30T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "35,000원부터",
-      "note": "접수 중",
-      "url": "https://mara1080.com/event/b8949d3b-ed3e-4cc5-86d1-49f7e1b02546",
-      "listingUrl": "https://runningon.co.kr/races/cheongju-musimcheon-noeul-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-27",
-      "lastChecked": "2026-12-13",
-      "official": true
-    },
-    {
-      "id": "feed-nningon-co-kr-races-cheongju-musimcheon-sun-2027",
-      "name": "2027 전마협 청주 무심천 투데이 마라톤대회 (일)",
-      "date": "2027-02-21",
-      "weekday": "일",
-      "place": "충북 청주 무심천 롤러스케이트장",
-      "distances": [
-        "풀",
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-09-17T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "35,000원부터",
-      "note": "접수 중(선착순)",
-      "url": "https://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc15",
-      "listingUrl": "https://runningon.co.kr/races/cheongju-musimcheon-sun-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-13",
-      "official": true
-    },
-    {
-      "id": "feed-ttps-runningon-co-kr-races-mubak-manse-walk-2027",
-      "name": "3.1절 108주년 기념 제20회 120Km 무박만세걷기",
-      "date": "2027-02-27",
-      "weekday": "토",
-      "place": "서울 훈련원공원 (을지로 국립의료원 옆)",
-      "distances": [
-        "120km",
-        "60km",
-        "34km",
-        "10km"
-      ],
-      "window": {
-        "openAt": "2027-02-20T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "15,000원부터",
-      "note": "접수 중",
-      "url": "https://www.walking.or.kr/02_05/",
-      "listingUrl": "https://runningon.co.kr/races/mubak-manse-walk-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-26",
-      "lastChecked": "2026-12-13",
-      "official": true
-    },
-    {
-      "id": "feed-n-co-kr-races-moneytoday-samiljeol-marathon-2027",
-      "name": "2027 머니투데이방송 삼일절 마라톤",
-      "date": "2027-03-01",
-      "weekday": "월",
-      "place": "서울 뚝섬한강공원 수변무대",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-11-05T00:00:00+09:00",
-        "closeAt": "2026-12-09T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "35,000원부터",
-      "note": "접수 마감",
-      "url": "https://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7d9",
-      "listingUrl": "https://runningon.co.kr/races/moneytoday-samiljeol-marathon-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-30",
-      "lastChecked": "2026-12-13",
-      "official": true
-    },
-    {
-      "id": "feed-unningon-co-kr-races-daejeon-trail-speedrun-2027",
-      "name": "제5회 대전트레일 스피드런 with NEDAO",
-      "date": "2027-03-06",
-      "weekday": "토",
-      "place": "대전 장동 만남공원",
-      "distances": [
-        "30km"
-      ],
-      "window": {
-        "openAt": "2026-11-14T00:00:00+09:00",
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "130,000원부터",
-      "note": "접수 중(선착순)",
-      "url": "https://srtrail.kr/index",
-      "listingUrl": "https://runningon.co.kr/races/daejeon-trail-speedrun-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-26",
-      "lastChecked": "2026-12-13",
-      "official": true
-    },
-    {
-      "id": "feed-ttps-runningon-co-kr-races-nanum-race-seoul-2027",
-      "name": "2027 나눔레이스 in 서울",
-      "date": "2027-03-07",
-      "weekday": "일",
-      "place": "서울 광화문광장 앞 대로변 출발(예정) · 무교로 도착",
-      "distances": [
-        "하프",
-        "10km"
-      ],
-      "window": {
-        "openAt": null,
-        "closeAt": null,
-        "openPrecision": "day"
-      },
-      "fees": "70,000원부터",
-      "note": "접수 일정 추후 공지",
-      "url": "https://k-player.or.kr/seoul2027",
-      "listingUrl": "https://runningon.co.kr/races/nanum-race-seoul-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-11-30",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -889,7 +864,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-01",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -915,7 +890,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-05",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -941,7 +916,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-05",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -968,7 +943,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-06",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -994,7 +969,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-07",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -1020,7 +995,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-11-30",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -1044,7 +1019,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-07",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -1070,7 +1045,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-10",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     },
     {
@@ -1096,7 +1071,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-11-23",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-14",
       "official": true
     }
   ]
