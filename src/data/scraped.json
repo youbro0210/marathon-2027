@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-17T12:35:00.197Z",
+  "collectedAt": "2026-12-17T21:52:52.133Z",
   "sources": [
     {
       "name": "러닝온",
@@ -63,7 +63,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -87,7 +87,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-27",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -108,13 +108,13 @@
         "closePrecision": "day"
       },
       "fees": "30,000원부터",
-      "note": "접수 D-5",
+      "note": "접수 D-4",
       "url": "https://daegumarathon.daegu.go.kr/",
       "listingUrl": "https://runningon.co.kr/races/daegu-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-23",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -142,7 +142,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-27",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -169,7 +169,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-02",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -194,7 +194,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-15",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -214,13 +214,13 @@
         "closePrecision": "day"
       },
       "fees": "공고 확인",
-      "note": "접수 D-4",
+      "note": "접수 D-3",
       "url": "https://www.masanmarathon.or.kr/",
       "listingUrl": "https://runningon.co.kr/races/masan-315-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-17",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -247,7 +247,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-17",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -268,13 +268,13 @@
         "closePrecision": "day"
       },
       "fees": "공고 확인",
-      "note": "접수 D-5",
+      "note": "접수 D-4",
       "url": "https://runsongdo.co.kr/",
       "listingUrl": "https://runningon.co.kr/races/songdo-leebongju-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-17",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -295,13 +295,13 @@
         "closePrecision": "day"
       },
       "fees": "30,000원부터",
-      "note": "접수 D-4",
+      "note": "접수 D-3",
       "url": "https://scrun.co.kr/",
       "listingUrl": "https://runningon.co.kr/races/seocheon-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-17",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -321,13 +321,13 @@
         "openPrecision": "day"
       },
       "fees": "25,000원부터",
-      "note": "오늘 10:00 오픈",
+      "note": "접수 중(선착순)",
       "url": "https://www.phrun.co.kr/",
       "listingUrl": "https://runningon.co.kr/races/pohang-tongil-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -347,13 +347,13 @@
         "closePrecision": "day"
       },
       "fees": "공고 확인",
-      "note": "접수 D-5",
+      "note": "접수 D-4",
       "url": "http://www.dhultra.kr/",
       "listingUrl": "https://runningon.co.kr/races/daejeon-hanbat-ultra-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-17",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -378,7 +378,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-17",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": false
     },
     {
@@ -403,7 +403,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-17",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -429,7 +429,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-17",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -455,7 +455,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-26",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -482,7 +482,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -507,7 +507,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -534,7 +534,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-02",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -559,7 +559,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -580,13 +580,13 @@
         "closePrecision": "day"
       },
       "fees": "40,000원부터",
-      "note": "접수 D-5",
+      "note": "접수 D-4",
       "url": "https://www.ulsanrunfesta.com/",
       "listingUrl": "https://runningon.co.kr/races/ulsan-runfesta-urun-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-17",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -611,7 +611,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-06",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -636,7 +636,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-10",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -656,13 +656,13 @@
         "openPrecision": "day"
       },
       "fees": "25,000원부터",
-      "note": "접수 D-4",
+      "note": "접수 D-3",
       "url": "https://runningon.co.kr/races/ulsan-gorae-marathon-2027",
       "listingUrl": "https://runningon.co.kr/races/ulsan-gorae-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-15",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": false
     },
     {
@@ -687,7 +687,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-02",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": false
     },
     {
@@ -712,7 +712,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -736,7 +736,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-15",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": false
     },
     {
@@ -761,7 +761,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-15",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -787,7 +787,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-15",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -814,7 +814,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-30",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -841,7 +841,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-06",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -867,7 +867,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-07",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -893,7 +893,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-11-30",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -917,7 +917,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-07",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -943,7 +943,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-10",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -969,7 +969,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-11-23",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -993,7 +993,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-15",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -1017,7 +1017,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     },
     {
@@ -1044,7 +1044,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-17",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "official": true
     }
   ]
