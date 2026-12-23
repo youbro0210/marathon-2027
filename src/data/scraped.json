@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T22:50:35.370Z",
+  "collectedAt": "2026-12-23T05:09:22.431Z",
   "sources": [
     {
       "name": "러닝온",
@@ -89,6 +89,30 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-23",
+      "lastChecked": "2026-12-23",
+      "official": true
+    },
+    {
+      "id": "feed-ps-runningon-co-kr-races-5k-spectacular-run-2027",
+      "name": "2027 5K 스펙타큘런",
+      "date": "2027-01-22",
+      "weekday": "금",
+      "place": "인천 송도 컨벤시아",
+      "distances": [
+        "5km"
+      ],
+      "window": {
+        "openAt": null,
+        "closeAt": null,
+        "openPrecision": "day"
+      },
+      "fees": "공고 확인",
+      "note": "접수 일정 추후 공지",
+      "url": "https://www.youtube.com/watch?v=cvrSic6L3hI",
+      "listingUrl": "https://runningon.co.kr/races/5k-spectacular-run-2027",
+      "sourceName": "러닝온",
+      "curated": false,
+      "firstSeen": "2026-11-27",
       "lastChecked": "2026-12-23",
       "official": true
     },
@@ -917,33 +941,6 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "official": true
-    },
-    {
-      "id": "feed-https-runningon-co-kr-races-korea-open-race-2027",
-      "name": "2027 제5회 코리아오픈레이스",
-      "date": "2027-03-13",
-      "weekday": "토",
-      "place": "서울 뚝섬한강공원 수변광장",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-12-18T00:00:00+09:00",
-        "closeAt": "2027-02-01T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "40,000원부터",
-      "note": "접수 중",
-      "url": "http://www.koreaopenrace.com/diorun/",
-      "listingUrl": "https://runningon.co.kr/races/korea-open-race-2027",
-      "sourceName": "러닝온",
-      "curated": false,
-      "firstSeen": "2026-12-06",
       "lastChecked": "2026-12-23",
       "official": true
     },
