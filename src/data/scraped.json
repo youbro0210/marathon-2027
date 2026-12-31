@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-31T14:01:15.327Z",
+  "collectedAt": "2026-12-31T23:16:16.210Z",
   "sources": [
     {
       "name": "러닝온",
@@ -12,7 +12,7 @@
       "name": "런파인더",
       "url": "https://runfinder.kr/",
       "ok": true,
-      "races": 9,
+      "races": 10,
       "note": "접수중 목록에서 상세 10건"
     }
   ],
@@ -63,7 +63,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-30",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -88,7 +88,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-23",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -114,7 +114,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-25",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -139,7 +139,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-13",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -164,7 +164,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-13",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -188,7 +188,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-13",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -213,7 +213,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -240,7 +240,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -265,7 +265,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-13",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -292,7 +292,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -317,7 +317,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-10",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -343,7 +343,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -368,7 +368,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-02",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -394,7 +394,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-17",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -420,7 +420,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -445,7 +445,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -465,13 +465,13 @@
         "closePrecision": "day"
       },
       "fees": "40,000원부터",
-      "note": "접수 D-1",
+      "note": "접수 중",
       "url": "http://www.bsama.co.kr/",
       "listingUrl": "https://runningon.co.kr/races/baegyangsan-forest-run-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -491,13 +491,13 @@
         "closePrecision": "day"
       },
       "fees": "공고 확인",
-      "note": "접수 D-1",
+      "note": "접수 중",
       "url": "http://gj100k.org/",
       "listingUrl": "https://runningon.co.kr/races/bitgoeul-ultra-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -522,7 +522,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -547,7 +547,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-15",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -576,7 +576,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -603,7 +603,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -628,7 +628,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-17",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -654,7 +654,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-17",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -679,7 +679,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-23",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -705,7 +705,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-13",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -731,7 +731,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-14",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -757,7 +757,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-14",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -784,7 +784,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-11-23",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -809,7 +809,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -835,7 +835,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-29",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -862,7 +862,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-29",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -889,7 +889,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -909,13 +909,13 @@
         "openPrecision": "day"
       },
       "fees": "공고 확인",
-      "note": "접수 중 푼샬 마라톤(마데이라) 2027 상세 정보 보기",
+      "note": "오늘 마감(현지) 푼샬 마라톤(마데이라) 2027 상세 정보 보기",
       "url": "https://runningon.co.kr/overseas/funchal-marathon-2027",
       "listingUrl": "https://runningon.co.kr/overseas/funchal-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-30",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -934,13 +934,13 @@
         "openPrecision": "day"
       },
       "fees": "공고 확인",
-      "note": "접수 중 판타이 말린도 하프 마라톤(페낭) 2027 상세 정보 보기",
+      "note": "접수 마감 판타이 말린도 하프 마라톤(페낭) 2027 상세 정보 보기",
       "url": "https://runningon.co.kr/overseas/pantai-malindo-half-marathon-2027",
       "listingUrl": "https://runningon.co.kr/overseas/pantai-malindo-half-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-30",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -960,13 +960,13 @@
         "openPrecision": "day"
       },
       "fees": "공고 확인",
-      "note": "접수 중 수방자야 하프 마라톤 2027 상세 정보 보기",
+      "note": "접수 마감 수방자야 하프 마라톤 2027 상세 정보 보기",
       "url": "https://runningon.co.kr/overseas/subang-jaya-half-marathon-2027",
       "listingUrl": "https://runningon.co.kr/overseas/subang-jaya-half-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-30",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -992,7 +992,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -1017,7 +1017,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-30",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -1045,7 +1045,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-30",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -1072,7 +1072,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -1098,7 +1098,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -1117,13 +1117,13 @@
         "openPrecision": "day"
       },
       "fees": "공고 확인",
-      "note": "추첨 신청 중 우시 마라톤 2027 상세 정보 보기",
+      "note": "추첨 신청 마감 우시 마라톤 2027 상세 정보 보기",
       "url": "https://runningon.co.kr/overseas/wuxi-marathon-2027",
       "listingUrl": "https://runningon.co.kr/overseas/wuxi-marathon-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-30",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -1147,7 +1147,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -1168,13 +1168,13 @@
         "openPrecision": "day"
       },
       "fees": "공고 확인",
-      "note": "접수 예정 에어리 비치 마라톤 페스티벌 2027 상세 정보 보기",
+      "note": "접수 중 에어리 비치 마라톤 페스티벌 2027 상세 정보 보기",
       "url": "https://runningon.co.kr/overseas/airlie-beach-marathon-festival-2027",
       "listingUrl": "https://runningon.co.kr/overseas/airlie-beach-marathon-festival-2027",
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -1204,7 +1204,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -1232,7 +1232,7 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
     },
     {
@@ -1256,189 +1256,8 @@
       "sourceName": "러닝온",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": false
-    },
-    {
-      "id": "feed-https-runfinder-kr-race-view-php-id-41565",
-      "name": "제19회 제천의림지삼한초록길 알몸마라톤",
-      "date": "2027-01-10",
-      "weekday": "일",
-      "place": "제천 의림지박물관 광장,",
-      "distances": [
-        "7km"
-      ],
-      "window": {
-        "openAt": "2026-11-14T00:00:00+09:00",
-        "closeAt": "2027-01-01T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "공고 확인",
-      "url": "http://jcaaf.com/",
-      "listingUrl": "https://runfinder.kr/race_view.php?id=41565",
-      "sourceName": "런파인더",
-      "curated": false,
-      "firstSeen": "2026-12-15",
-      "lastChecked": "2026-12-31",
-      "official": true
-    },
-    {
-      "id": "feed-https-runfinder-kr-race-view-php-id-57240",
-      "name": "스노우 트레일 런 태백 2027",
-      "date": "2027-01-24",
-      "weekday": "일",
-      "place": "태백 고원체육관,",
-      "distances": [
-        "17km"
-      ],
-      "window": {
-        "openAt": "2026-11-25T00:00:00+09:00",
-        "closeAt": "2027-01-01T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "공고 확인",
-      "url": "http://snowtrail.kr",
-      "listingUrl": "https://runfinder.kr/race_view.php?id=57240",
-      "sourceName": "런파인더",
-      "curated": false,
-      "firstSeen": "2026-12-16",
-      "lastChecked": "2026-12-31",
-      "official": true
-    },
-    {
-      "id": "feed-https-runfinder-kr-race-view-php-id-19678",
-      "name": "2027 전마협 청주 무심천 투데이 마라톤",
-      "date": "2027-02-21",
-      "weekday": "일",
-      "place": "청주 무심천 롤러스케이트장,",
-      "distances": [
-        "풀",
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-09-17T00:00:00+09:00",
-        "closeAt": "2027-01-01T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "공고 확인",
-      "url": "http://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc15",
-      "listingUrl": "https://runfinder.kr/race_view.php?id=19678",
-      "sourceName": "런파인더",
-      "curated": false,
-      "firstSeen": "2026-12-17",
-      "lastChecked": "2026-12-31",
-      "official": true
-    },
-    {
-      "id": "feed-https-runfinder-kr-race-view-php-id-44186",
-      "name": "2027 경기수원국제하프마라톤",
-      "date": "2027-02-28",
-      "weekday": "일",
-      "place": "수원종합운동장,",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-11-20T00:00:00+09:00",
-        "closeAt": "2027-01-01T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "공고 확인",
-      "url": "http://ggimarathon.com",
-      "listingUrl": "https://runfinder.kr/race_view.php?id=44186",
-      "sourceName": "런파인더",
-      "curated": false,
-      "firstSeen": "2026-11-23",
-      "lastChecked": "2026-12-31",
-      "official": true
-    },
-    {
-      "id": "feed-https-runfinder-kr-race-view-php-id-59236",
-      "name": "2027성주참외전국마라톤",
-      "date": "2027-03-14",
-      "weekday": "일",
-      "place": "성주별고을운동장,",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-12-28T00:00:00+09:00",
-        "closeAt": "2027-01-01T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "공고 확인",
-      "url": "http://sjmelon.kr",
-      "listingUrl": "https://runfinder.kr/race_view.php?id=59236",
-      "sourceName": "런파인더",
-      "curated": false,
-      "firstSeen": "2026-12-28",
-      "lastChecked": "2026-12-31",
-      "official": true
-    },
-    {
-      "id": "feed-https-runfinder-kr-race-view-php-id-44194",
-      "name": "제26회 합천벚꽃마라톤",
-      "date": "2027-03-28",
-      "weekday": "일",
-      "place": "합천공설운동장,",
-      "distances": [
-        "풀",
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-12-01T00:00:00+09:00",
-        "closeAt": "2027-01-01T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "공고 확인",
-      "url": "http://www.hcmrt.or.kr/ko/index.html",
-      "listingUrl": "https://runfinder.kr/race_view.php?id=44194",
-      "sourceName": "런파인더",
-      "curated": false,
-      "firstSeen": "2026-12-19",
-      "lastChecked": "2026-12-31",
-      "official": true
-    },
-    {
-      "id": "feed-https-runfinder-kr-race-view-php-id-46167",
-      "name": "2027 영주소백산마라톤",
-      "date": "2027-04-04",
-      "weekday": "일",
-      "place": "영주시민운동장,",
-      "distances": [
-        "풀",
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-11-23T00:00:00+09:00",
-        "closeAt": "2027-01-01T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "공고 확인",
-      "url": "http://www.sobaekmarathon.go.kr",
-      "listingUrl": "https://runfinder.kr/race_view.php?id=46167",
-      "sourceName": "런파인더",
-      "curated": false,
-      "firstSeen": "2026-12-21",
-      "lastChecked": "2026-12-31",
-      "official": true
     },
     {
       "id": "feed-https-runfinder-kr-race-view-php-id-23525",
@@ -1461,7 +1280,7 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-21",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "official": true
     },
     {
@@ -1487,7 +1306,208 @@
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2026-12-31",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
+      "official": true
+    },
+    {
+      "id": "feed-https-runfinder-kr-race-view-php-id-53343",
+      "name": "제21회 창녕부곡온천마라톤",
+      "date": "2027-03-13",
+      "weekday": "토",
+      "place": "창녕스포츠파크 5구장,",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-12-07T00:00:00+09:00",
+        "closeAt": "2027-01-09T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "url": "http://www.cngmarathon.co.kr",
+      "listingUrl": "https://runfinder.kr/race_view.php?id=53343",
+      "sourceName": "런파인더",
+      "curated": false,
+      "firstSeen": "2026-12-31",
+      "lastChecked": "2027-01-01",
+      "official": true
+    },
+    {
+      "id": "feed-https-runfinder-kr-race-view-php-id-90468",
+      "name": "2027 전마협 새해맞이 무료초청10k 런",
+      "date": "2027-01-16",
+      "weekday": "토",
+      "place": "금산세계인삼엑스포광장,",
+      "distances": [
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-12-23T00:00:00+09:00",
+        "closeAt": "2027-01-11T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "url": "http://mara1080.com/event/a78b48b3-2703-4fda-bdc7-5598f5154fc5",
+      "listingUrl": "https://runfinder.kr/race_view.php?id=90468",
+      "sourceName": "런파인더",
+      "curated": false,
+      "firstSeen": "2027-01-01",
+      "lastChecked": "2027-01-01",
+      "official": true
+    },
+    {
+      "id": "feed-https-runfinder-kr-race-view-php-id-53326",
+      "name": "2027 동계훈련마라톤대회",
+      "date": "2027-01-30",
+      "weekday": "토",
+      "place": "화성궁평항일원,",
+      "distances": [
+        "하프",
+        "10km",
+        "32km"
+      ],
+      "window": {
+        "openAt": "2026-11-23T00:00:00+09:00",
+        "closeAt": "2027-01-16T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "url": "http://kihogprun.co.kr",
+      "listingUrl": "https://runfinder.kr/race_view.php?id=53326",
+      "sourceName": "런파인더",
+      "curated": false,
+      "firstSeen": "2027-01-01",
+      "lastChecked": "2027-01-01",
+      "official": true
+    },
+    {
+      "id": "feed-https-runfinder-kr-race-view-php-id-90470",
+      "name": "2027 똥바람 알통구보대회",
+      "date": "2027-01-30",
+      "weekday": "토",
+      "place": "철원군 승일공원 일원,",
+      "distances": [
+        "6.32km"
+      ],
+      "window": {
+        "openAt": "2026-12-24T00:00:00+09:00",
+        "closeAt": "2027-01-16T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "url": "http://winterrun.co.kr",
+      "listingUrl": "https://runfinder.kr/race_view.php?id=90470",
+      "sourceName": "런파인더",
+      "curated": false,
+      "firstSeen": "2027-01-01",
+      "lastChecked": "2027-01-01",
+      "official": true
+    },
+    {
+      "id": "feed-https-runfinder-kr-race-view-php-id-59250",
+      "name": "2027 나눔 레이스 인 용인",
+      "date": "2027-04-18",
+      "weekday": "일",
+      "place": "세리박 위드 용인,",
+      "distances": [
+        "10km",
+        "5km",
+        "15km"
+      ],
+      "window": {
+        "openAt": "2026-12-01T00:00:00+09:00",
+        "closeAt": "2027-01-16T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "url": "http://nanumrun.or.kr/main.php",
+      "listingUrl": "https://runfinder.kr/race_view.php?id=59250",
+      "sourceName": "런파인더",
+      "curated": false,
+      "firstSeen": "2026-12-05",
+      "lastChecked": "2027-01-01",
+      "official": true
+    },
+    {
+      "id": "feed-https-runfinder-kr-race-view-php-id-13743",
+      "name": "서울 관악산트레일",
+      "date": "2027-03-07",
+      "weekday": "일",
+      "place": "낙성공원동상앞(낙성대로77),",
+      "distances": [
+        "14km"
+      ],
+      "window": {
+        "openAt": "2026-12-06T00:00:00+09:00",
+        "closeAt": "2027-01-17T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "url": "http://www.mtrailrun.kr/",
+      "listingUrl": "https://runfinder.kr/race_view.php?id=13743",
+      "sourceName": "런파인더",
+      "curated": false,
+      "firstSeen": "2026-12-04",
+      "lastChecked": "2027-01-01",
+      "official": true
+    },
+    {
+      "id": "feed-https-runfinder-kr-race-view-php-id-23516",
+      "name": "2027 북극곰 마라톤",
+      "date": "2027-01-23",
+      "weekday": "토",
+      "place": "신정교 하부 영롱이 억새구장,",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-11-04T00:00:00+09:00",
+        "closeAt": "2027-01-18T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "url": "http://polarbearrun.kr",
+      "listingUrl": "https://runfinder.kr/race_view.php?id=23516",
+      "sourceName": "런파인더",
+      "curated": false,
+      "firstSeen": "2027-01-01",
+      "lastChecked": "2027-01-01",
+      "official": true
+    },
+    {
+      "id": "feed-https-runfinder-kr-race-view-php-id-50776",
+      "name": "마블 버추얼런 2026",
+      "date": "2027-01-19",
+      "weekday": "화",
+      "place": "온라인 (전국 어디서나),",
+      "distances": [
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-11-11T00:00:00+09:00",
+        "closeAt": "2027-01-20T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "url": "https://marvelrunkorea2026.com/virtual-run",
+      "listingUrl": "https://runfinder.kr/race_view.php?id=50776",
+      "sourceName": "런파인더",
+      "curated": false,
+      "firstSeen": "2027-01-01",
+      "lastChecked": "2027-01-01",
       "official": true
     }
   ]
