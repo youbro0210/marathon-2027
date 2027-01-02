@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-02T05:14:45.344Z",
+  "collectedAt": "2027-01-02T13:13:40.597Z",
   "sources": [
     {
       "name": "러닝온",
@@ -1482,6 +1482,32 @@
       "official": false
     },
     {
+      "id": "feed-https-runfinder-kr-race-view-php-id-73333",
+      "name": "2027 고래마라톤",
+      "date": "2027-04-11",
+      "weekday": "일",
+      "place": "울산광역시 태화강 둔치,",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "window": {
+        "openAt": "2026-12-21T00:00:00+09:00",
+        "closeAt": "2027-01-05T00:00:00+09:00",
+        "openPrecision": "day",
+        "closePrecision": "day"
+      },
+      "fees": "공고 확인",
+      "url": "http://gorae-2027-load-check.poisedname32.chatgpt.site/",
+      "listingUrl": "https://runfinder.kr/race_view.php?id=73333",
+      "sourceName": "런파인더",
+      "curated": false,
+      "firstSeen": "2027-01-02",
+      "lastChecked": "2027-01-02",
+      "official": true
+    },
+    {
       "id": "feed-https-runfinder-kr-race-view-php-id-23525",
       "name": "2027 부천국제10km로드레이스",
       "date": "2027-03-07",
@@ -1702,30 +1728,6 @@
       "fees": "공고 확인",
       "url": "http://polarbearrun.kr",
       "listingUrl": "https://runfinder.kr/race_view.php?id=23516",
-      "sourceName": "런파인더",
-      "curated": false,
-      "firstSeen": "2027-01-01",
-      "lastChecked": "2027-01-02",
-      "official": true
-    },
-    {
-      "id": "feed-https-runfinder-kr-race-view-php-id-50776",
-      "name": "마블 버추얼런 2026",
-      "date": "2027-01-19",
-      "weekday": "화",
-      "place": "온라인 (전국 어디서나),",
-      "distances": [
-        "5km"
-      ],
-      "window": {
-        "openAt": "2026-11-11T00:00:00+09:00",
-        "closeAt": "2027-01-20T00:00:00+09:00",
-        "openPrecision": "day",
-        "closePrecision": "day"
-      },
-      "fees": "공고 확인",
-      "url": "https://marvelrunkorea2026.com/virtual-run",
-      "listingUrl": "https://runfinder.kr/race_view.php?id=50776",
       "sourceName": "런파인더",
       "curated": false,
       "firstSeen": "2027-01-01",
